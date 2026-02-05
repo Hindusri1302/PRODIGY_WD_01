@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ExploreAway — Tours & Destinations</title>
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="nav-container">
+        <a href="#home" class="logo">ExploreAway</a>
+
+        <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#destinations">Destinations</a></li>
+          <li><a class="nav-link" href="#tours">Tours</a></li>
+          <li><a class="nav-link" href="#booking">Booking</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1>Discover your next adventure</h1>
+          <p>Curated tours, unforgettable destinations, local guides — travel with confidence.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#destinations">Explore Destinations</a>
+            <button class="btn ghost" id="bookNowBtn">Book a Tour</button>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-image" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=60')"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="destinations" class="panel">
+      <div class="container">
+        <h2>Popular Destinations</h2>
+        <p class="lead">Handpicked spots for amazing experiences.</p>
+
+        <div class="grid destinations-grid">
+          <article class="card dest-card">
+            <button class="card-media" data-large="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=80" aria-label="Open Bali image">
+              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="Tropical beach, Bali">
+            </button>
+            <div class="card-body">
+              <h3>Bali, Indonesia</h3>
+              <p>Beaches, temples and rice terraces for a tropical escape.</p>
+              <div class="card-actions">
+                <a href="#tours" class="btn small">View Tours</a>
+                <button class="btn small outline book-tour">Book</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card dest-card">
+            <button class="card-media" data-large="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1400&q=80" aria-label="Open Iceland image">
+              <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=800&q=60" alt="Glacial landscape, Iceland">
+            </button>
+            <div class="card-body">
+              <h3>Iceland</h3>
+              <p>Glaciers, waterfalls and northern lights adventures.</p>
+              <div class="card-actions">
+                <a href="#tours" class="btn small">View Tours</a>
+                <button class="btn small outline book-tour">Book</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card dest-card">
+            <button class="card-media" data-large="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80" aria-label="Open Kyoto image">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="Temple, Kyoto">
+            </button>
+            <div class="card-body">
+              <h3>Kyoto, Japan</h3>
+              <p>Historic temples, exquisite cuisine and seasonal beauty.</p>
+              <div class="card-actions">
+                <a href="#tours" class="btn small">View Tours</a>
+                <button class="btn small outline book-tour">Book</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tours" class="panel">
+      <div class="container">
+        <h2>Featured Tours</h2>
+        <p class="lead">Small groups, guided experiences, and flexible dates.</p>
+
+        <div class="grid tours-grid">
+          <div class="card tour-card">
+            <img class="tour-img" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1000&q=60" alt="Guided hike">
+            <div class="card-body">
+              <h3>Coastal Hike & Picnic</h3>
+              <p>Half-day guided hike with local snacks and sunset views.</p>
+              <div class="tour-meta">Duration: 4 hrs · Price: $65</div>
+              <div class="card-actions">
+                <button class="btn small primary book-tour">Book</button>
+                <a class="btn small outline" href="#contact">Ask a Question</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card tour-card">
+            <img class="tour-img" src="https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?auto=format&fit=crop&w=1000&q=60" alt="City walking tour">
+            <div class="card-body">
+              <h3>City Cultural Walk</h3>
+              <p>Full-day immersive tour with visits to local artisans and markets.</p>
+              <div class="tour-meta">Duration: 8 hrs · Price: $120</div>
+              <div class="card-actions">
+                <button class="btn small primary book-tour">Book</button>
+                <a class="btn small outline" href="#contact">Ask a Question</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card tour-card">
+            <img class="tour-img" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1000&q=60" alt="Boat tour">
+            <div class="card-body">
+              <h3>Island Boat Excursion</h3>
+              <p>Snorkel, swim and relax on a private island day trip.</p>
+              <div class="tour-meta">Duration: 7 hrs · Price: $150</div>
+              <div class="card-actions">
+                <button class="btn small primary book-tour">Book</button>
+                <a class="btn small outline" href="#contact">Ask a Question</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="panel booking-panel">
+      <div class="container">
+        <h2>Book a Tour</h2>
+        <p class="lead">Tell us which tour and date, and we'll get back to you.</p>
+
+        <form id="bookingForm" class="booking-form" novalidate>
+          <div class="form-grid">
+            <label>
+              Name
+              <input name="name" type="text" required />
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" required />
+            </label>
+            <label>
+              Tour
+              <select name="tour" required>
+                <option value="">Select a tour</option>
+                <option>Coastal Hike & Picnic</option>
+                <option>City Cultural Walk</option>
+                <option>Island Boat Excursion</option>
+              </select>
+            </label>
+            <label>
+              Date
+              <input name="date" type="date" required />
+            </label>
+          </div>
+
+          <label class="full">
+            Message
+            <textarea name="message" rows="4" placeholder="Any requests or notes"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Request Booking</button>
+            <button class="btn ghost" type="reset">Reset</button>
+          </div>
+
+          <div id="bookingMsg" class="form-msg" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="lead">Questions? We're happy to help.</p>
+
+        <div class="contact-grid">
+          <div>
+            <h3>Head Office</h3>
+            <p>123 Traveler Ave, Suite 100<br />City, Country</p>
+            <p>Email: hello@exploreaway.example</p>
+            <p>Phone: +1 (555) 123‑4567</p>
+          </div>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <label>
+              Name
+              <input name="name" type="text" required />
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" required />
+            </label>
+            <label class="full">
+              Message
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="btn primary" type="submit">Send Message</button>
+            </div>
+            <div id="contactMsg" class="form-msg" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> ExploreAway — All rights reserved.</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Lightbox / Booking Modal -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-dismiss="modal"></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
